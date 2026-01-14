@@ -11,8 +11,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(10, 'minutes').toDate(),
     price: {
-        amount: 250,
-        currency: 'EUR'
+      amount: 250,
+      currency: 'EUR'
     }
   },
   {
@@ -24,8 +24,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(2, 'minutes').toDate(),
     price: {
-        amount: 145.5,
-        currency: 'EUR'
+      amount: 145.5,
+      currency: 'EUR'
     }
   },
   {
@@ -37,8 +37,8 @@ export const bookings: Booking[] = [
     class: BookingClass.NORMAL,
     departureTime: dayjs().add(3, 'days').toDate(),
     price: {
-        amount: 48.55,
-        currency: 'GBP'
+      amount: 48.55,
+      currency: 'GBP'
     }
   },
   {
@@ -50,8 +50,8 @@ export const bookings: Booking[] = [
     class: BookingClass.NORMAL,
     departureTime: dayjs().add(7, 'days').toDate(),
     price: {
-        amount: 69.67,
-        currency: 'GBP'
+      amount: 69.67,
+      currency: 'GBP'
     }
   },
   {
@@ -63,8 +63,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(10, 'days').toDate(),
     price: {
-        amount: 48.55,
-        currency: 'GBP'
+      amount: 48.55,
+      currency: 'GBP'
     }
   },
   {
@@ -76,8 +76,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(8, 'days').toDate(),
     price: {
-        amount: 90.25,
-        currency: 'EUR'
+      amount: 90.25,
+      currency: 'EUR'
     }
   },
   {
@@ -89,8 +89,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(5, 'hours').toDate(),
     price: {
-        amount: 90.25,
-        currency: 'EUR'
+      amount: 90.25,
+      currency: 'EUR'
     }
   },
   {
@@ -102,8 +102,8 @@ export const bookings: Booking[] = [
     class: BookingClass.FIRST,
     departureTime: dayjs().add(3, 'hours').toDate(),
     price: {
-        amount: 90.25,
-        currency: 'EUR'
+      amount: 90.25,
+      currency: 'EUR'
     }
   },
 ];
