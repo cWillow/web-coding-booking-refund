@@ -10,6 +10,7 @@ import { NoRefundableError } from '../../shared/errors';
 
 describe('getRefund', () => {
   // TODO: add more test cases based on the decision tree
+  // ^^
   it('should not be refundable when the booking is less than 3 mins away', () => {
     const booking: Booking = {
       id: '1',
