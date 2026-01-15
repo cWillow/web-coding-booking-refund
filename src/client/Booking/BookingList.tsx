@@ -13,6 +13,7 @@ export function BookingList() {
     let ignore = false;
 
 
+    // TODO: use tanstack or similar to fetch and cache bookings
     fetch('/bookings')
       .then((res) => res.json())
       .then((data) => {
